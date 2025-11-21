@@ -1,7 +1,7 @@
 # ¡Hola! Soy oneirac 👋
 
 ## Acerca de mí
-Soy un estudiante y desarrollador apasionado por la tecnología. Me encanta trabajar con:
+Ingeniero Comercial, estudiante de MG Data Science y aprendiendo a desarrollar. Me encanta trabajar con:
 
 - 🐍 Python
 - 🌐 Desarrollo Web
@@ -9,7 +9,7 @@ Soy un estudiante y desarrollador apasionado por la tecnología. Me encanta trab
 - 💾 Bases de Datos
 
 ## Proyectos Destacados
-- **cuidartesalud.cl** - Plataforma web para servicios de cuidado
+- **Analisis Educacionales** - Actualmente Analista de Procesos AcadEmicos 
 - **Análisis con Streamlit** - Aplicaciones interactivas de datos
 
 ## Aprendiendo Constantemente
@@ -19,7 +19,7 @@ Estoy mejorando mis habilidades en:
 - Arquitectura de Software
 
 ## Conecta Conmigo
-- 📧 Email: contacto@ejemplo.com
+- 📧 Email: osvaldoneira@gmail.com
 - 💼 LinkedIn: /in/oneirac
 - 🐙 GitHub: @oneirac
 
